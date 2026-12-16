@@ -1,6 +1,6 @@
 # Difference-in-Differences with Multiple Time Periods
 
-**Master's Thesis in Economics – University of Bonn (2025)**
+**Master's Thesis in Economics – University of Bonn**
 
 ## Project Overview
 
